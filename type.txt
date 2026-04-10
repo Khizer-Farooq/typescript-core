@@ -1,0 +1,190 @@
+interface Intro{
+name:string;
+age:number;
+work:string;
+}
+
+let MyIntro : Intro  = {
+    age: 23 ,
+    name:"khizer",
+    work:"engineer",
+}
+
+let a:number;
+a=12;
+let b :number
+b=23;
+console.log(a+b);
+
+function add(a:number,b:number):number{
+    return a+b;
+}
+let result = add(23,2)
+console.log(result)
+
+type Status = "pending" | "approved" | "rejected"
+
+function SetStatus(status:Status):void{
+    console.log(`our status is :${status}`)
+}
+
+SetStatus("approved")
+
+interface Shape{
+    shape:string;
+}
+
+interface Circle{
+    radius:number;
+}
+
+type ShapeCircle = Shape & Circle;
+let CalCircle:ShapeCircle = {
+    shape:"circle",
+    radius:23
+   
+}
+ console.log(CalCircle)
+
+
+
+class Dog{
+ bark(){
+     console.log("barkkk")
+ }    
+}
+
+class Cat{
+    meow(){
+        console.log("meowww")
+    }
+}
+
+function MakeSound(animal :Dog|Cat){
+    if(animal instanceof Dog){
+        animal.bark();
+        
+    }
+    else{
+        animal.meow();
+    }
+}
+// function identity<T>( args:T):T{
+//     return args
+    
+// }
+
+// let user1 = identity("myself")
+// let user2 = identity(234)
+
+
+
+
+// function getelement<T>(arr:T[]):T|undefined{
+//     return arr[0]
+// }
+
+
+// let numbers = getelement([1,2,3,4,5])
+// let names = getelement(["khizer","ali","ahmed"])
+// console.log(numbers)
+// console.log(names)
+
+// interface keyValuePair<K,V>{
+//     key:{
+//         name:string;
+//         key:K;
+//     }
+//     value:V;
+// }
+// let pair1 : keyValuePair<string,number> = {
+//     key:{
+//         name:"khizer",
+//         key:"age"
+//     },
+//     value:23
+// }
+
+// interface Todo{
+//     id:number;
+//     title:string;
+//     completed:boolean;
+// }
+// type PartailTodo = Partial<Todo>;
+//     let todo1:PartailTodo = {
+//     id:1,
+//     title:"learn typescript"
+// }
+
+// type ReadonlyTodo = Readonly<Todo>;
+// let todo2:ReadonlyTodo = {
+//     id:2,
+//     title:"learn typescript",
+//     completed:false
+// }
+// type PickTodo = Pick<Todo,"id"|"title">
+// let todo3:PickTodo = {
+//     id:3,
+//     title:"learn typescript"
+// }
+
+// type OmitTodo = Omit<Todo,"completed">
+// let todo4:OmitTodo = {
+//     id:4,
+//     title:"learn typescript"
+// }
+
+// type PageInfo={
+//     title:string;
+//     url:string;
+// };
+
+// type Pages = "home" | "about" | "contact";
+// type Merged = Record<Pages,PageInfo>;
+// let myPages:Merged = {
+//     home:{title:"Home Page",url:"/home"},
+//     about:{title:"About Us",url:"/about"},
+//     contact:{title:"Contact Us",url:"/contact"}
+// }
+
+// function CreateUser(){
+//     return {
+//         name:"khizer",
+//         age:23,
+//         email:""
+// }
+//     }
+
+//     type User = ReturnType<typeof CreateUser>;
+    
+//     enum Direction{
+//     Up=1,
+//     Down,
+//     Left,
+//     Right
+// }
+// let dir:Direction = Direction.Right;
+
+// enum Color{
+//     Red="red",
+//     Green="green",
+//     Blue="blue",
+// }
+// let color:Color = Color.Green;
+
+// const enum StatusCode{
+//     Success=200,
+//     NotFound=404,   }
+
+//     function getStatusMessage(code:StatusCode):string{
+//         switch(code){
+//             case StatusCode.Success:
+//                 return "Success";
+//             case StatusCode.NotFound:
+//                 return "Not Found";
+//             default:
+//                 return "Unknown Status Code";
+//         }}
+
+
+   
